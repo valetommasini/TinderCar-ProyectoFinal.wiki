@@ -1,0 +1,3 @@
+Sprint Planning Meeting: Hubo una reunión para organizar cómo ajustar el proyecto anterior a Angular. Se decidieron qué pantallas necesitábamos para desarrollar nuestro módulo e-commerce. Se estableció definitivamente cómo iba a funcionar el e-commerce. Se decidió modificar la idea inicial que teníamos al pensar la aplicación.
+
+En este sprint hubo varias reuniones, dailys para ponernos al tanto con el funcionamiento de angular y se trabajo bastante en linea para poder en grupo ir logrando armar el funcionamiento y la lógica que seguiría el e-commerce.
