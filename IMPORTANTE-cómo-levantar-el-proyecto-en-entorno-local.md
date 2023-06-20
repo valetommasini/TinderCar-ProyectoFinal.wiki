@@ -14,5 +14,5 @@ create database pruebaback;
 3. python .\manage.py runserver
 
 4)en la terminal del FrontEnd_TinderCar realizar los siguientes comandos:
--npm install
--ng serve --open
+1.npm install
+2.ng serve --open
